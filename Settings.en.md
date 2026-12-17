@@ -28,7 +28,7 @@ The Settings page is a wheel list too: one item per row, current value on the ri
 
 | Item | Default | Meaning |
 | --- | --- | --- |
-| Language | Follow system | System / 简体中文 / English / 日本語. Switching rebuilds the UI and stops current speech |
+| Language | Follow system | System / 简体中文 / 繁體中文 / English / 日本語 / 한국어, six options. Switching rebuilds the UI and stops current speech. Traditional Chinese is OpenCC-converted from Simplified; Korean is hand-translated. A device set to zh-TW or ko starts in that language |
 | Delayed speak | Off | 10 / 30 / 60 minutes, see [Usage](Usage.en) |
 | User dictionary | Empty | See [Usage](Usage.en) |
 

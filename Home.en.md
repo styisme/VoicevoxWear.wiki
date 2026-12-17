@@ -31,7 +31,7 @@ Offline **text-to-speech for Wear OS**, built on VOICEVOX. The "text → speech"
 | User dictionary | Pin katakana readings for proper nouns |
 | System TTS | Reports ja / zh / en; usable by other apps and notification reading |
 | Look | Round-screen padding, dynamic colour, dark mode |
-| Languages | 简体中文 / English / 日本語 |
+| Languages | 简体中文 / 繁體中文 / English / 日本語 / 한국어, six options |
 
 ## Pages
 
